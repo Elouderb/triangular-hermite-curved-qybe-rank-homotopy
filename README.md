@@ -1,6 +1,12 @@
 # Triangular-Hermite C_infty = 2 Uniformizer Irrationality Measures, Curved s = -2 Quantum Yang-Baxter Dagger Kernels, and Staged Geodesic-Log Continuous Rank-Homotopy with Complex-Rank Monodromy
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25768483.svg)](https://doi.org/10.5281/zenodo.25768483)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2902--7856-A6CE39?logo=orcid)](https://orcid.org/0009-0003-2902-7856)
+[![Paper License: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](LICENSE-PAPER.txt)
+[![Code License: GPL v3](https://img.shields.io/badge/Code-GPLv3-blue.svg)](LICENSE)
+
 **Author:** Ethan Louderback ([ORCID: 0009-0003-2902-7856](https://orcid.org/0009-0003-2902-7856))  
+**Zenodo DOI:** [10.5281/zenodo.25768483](https://doi.org/10.5281/zenodo.25768483) ([Zenodo Record](https://zenodo.org/records/25768483))  
 **MSC (2020):** Primary 11J82, 16T25, 65H20; Secondary 11J61, 15A66, 11S80, 14P15, 33E99, 65G20  
 **Manuscript PDF:** [`paper/main.pdf`](paper/main.pdf)  
 **Parent Research Archive:** [`Elouderb/operator_theory` (`65939e6`)](https://github.com/Elouderb/operator_theory/tree/65939e6)
@@ -83,7 +89,9 @@ Lean 4 / Mathlib project at pinned commit `65939e6`.
   title  = {Triangular-Hermite C_infty = 2 Uniformizer Irrationality Measures, Curved s = -2 Quantum Yang-Baxter Dagger Kernels, and Staged Geodesic-Log Continuous Rank-Homotopy with Complex-Rank Monodromy},
   year   = {2026},
   month  = {dec},
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25768483},
   url    = {https://github.com/Elouderb/triangular-hermite-curved-qybe-rank-homotopy},
-  note   = {Preprint; ORCID: 0009-0003-2902-7856}
+  note   = {Zenodo Preprint (DOI: 10.5281/zenodo.25768483); ORCID: 0009-0003-2902-7856}
 }
 ```
